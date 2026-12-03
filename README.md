@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/hero.svg" alt="余影 AFTERIMAGE" width="100%"></p>
 
 <p align="center"><strong>AFTERIMAGE（余影）</strong>是一款独立开发的免费 Android 影视资料与观影记录应用。</p>
-<p align="center"><a href="https://api.yuyingfilm.top/app">下载 APK</a> · <a href="https://github.com/myy152/afterimage-releases/releases/latest">GitHub Releases</a></p>
+<p align="center"><a href="https://yuyingfilm.top/">官网与下载（yuyingfilm.top）</a> · <a href="https://github.com/myy152/afterimage-releases/releases/latest">GitHub Releases</a></p>
 
 ## 评分海报
 
@@ -39,7 +39,7 @@
 <details>
 <summary>为什么有的作品缺分、图片或下载加载慢？</summary>
 
-各平台的收录与评分范围不同，网络及第三方服务限制也可能影响加载，可稍后重试或切换网络。GitHub 下载慢时可使用上方「下载 APK」入口。评分及资料以原平台为准。
+各平台的收录与评分范围不同，网络及第三方服务限制也可能影响加载，可稍后重试或切换网络。GitHub 下载慢时可使用上方「官网与下载」入口。评分及资料以原平台为准。
 
 </details>
 
